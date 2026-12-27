@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #fff;
+  color: #000;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+/* Top navigation bar */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px;
+  background-color: #e9e9e9;
+  border-bottom: 1px solid #aaa;
+}
+
+nav a {
+  width: 126px;
+  padding: 6px 0;
+  border: 1px solid #212121;
+  border-radius: 3px;
+  background-color: #eee;
+  color: #212121;
+  font-size: 15px;
+  text-align: center;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current='page'] {
+  background-color: #ccc;
+}
+
+/* Main content */
+.canvas {
+  max-width: 400px;
+  margin: 85px auto 0;
+  padding: 0 10px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+h2 {
+  margin: 20px 0 0;
+  font-size: 22px;
+  line-height: 1.15;
+}
+
+/* Color boxes */
+.button {
+  display: inline-block;
+  width: 88px;
+  height: 88px;
+  border: 2px solid #212121;
+  cursor: pointer;
+}
+
+#grey {
+  background-color: grey;
+}
+
+#white {
+  background-color: white;
+}
+
+#blue {
+  background-color: blue;
+}
+
+#yellow {
+  background-color: yellow;
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: black; color: rgb(85, 45, 45);">
+    <h1>Chai aur Javascript</h1>
+    <button id="start">Start</button>
+    <button id="stop">Stop</button>
+    <script>
+        let intervalId = null;
+
+        const sayName = function(){
+            console.log("Aditya");
+        }
+
+        document.querySelector('#start').addEventListener('click', function(){
+            // already chal raha hai to dusra interval mat banao
+            if (intervalId === null) {
+                intervalId = setInterval(sayName, 2000);
+            }
+        })
+
+        document.querySelector('#stop').addEventListener('click', function(){
+            clearInterval(intervalId);
+            intervalId = null;
+            console.log("Stop ho gaya bhai");
+        })
+    </script>
+</body>
+</html>

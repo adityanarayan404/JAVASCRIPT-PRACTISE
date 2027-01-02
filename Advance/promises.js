@@ -52,3 +52,26 @@ promiseFour.then((user, ) => {
 }).finally(() => {
     console.log("The promise is either resolved or rejected")
 })
+
+const promiseFive = new Promise((resolve, reject) => {
+     setTimeout(() => {
+        let error = true;
+        // let error = false;
+        if (!error) {
+            resolve({username: "javascript", password: 123})
+        }else{
+            reject('js Something went wrong')
+        }
+    }, 3000);
+})
+
+async function consumePromiseFive(){
+    try{
+        const respose = await promiseFive
+        console.log(respose);
+    } catch (error) {
+        console.log(error);
+    }
+}
+
+consumePromiseFive()

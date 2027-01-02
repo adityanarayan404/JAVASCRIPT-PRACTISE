@@ -29,3 +29,26 @@ const promiseThree = new Promise ( function(resolve, reject) {
 promiseThree.then((user) => {
     console.log(user);
 })
+
+const promiseFour = new Promise((resolve, reject) => {
+    setTimeout(() => {
+        let error = true;
+        // let error = false;
+        if (!error) {
+            resolve({username: "aditya", password: 123})
+        }else{
+            reject('ERROR Something went wrong')
+        }
+    }, 2000);
+})
+
+promiseFour.then((user, ) => {
+    console.log(user);
+    return user.username
+}).then((username) => {
+    console.log(username);
+}).catch((error) => {
+    console.log(error);
+}).finally(() => {
+    console.log("The promise is either resolved or rejected")
+})
